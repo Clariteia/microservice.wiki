@@ -1,1 +1,3 @@
-Welcome to the microservice_template wiki!
+Welcome to the Minos Microservice wiki!
+
+
